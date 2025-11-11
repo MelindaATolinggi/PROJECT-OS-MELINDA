@@ -1,7 +1,7 @@
 # PROJECT-OS-MELINDA
 Project Based Learning 1
 # LANGKAH 1 BUAT STRUKTUR DIREKTORI
-# Membuat Direkotori tugas_proyek dan Berpindah Direktori ke tugas_proyek
+# Membuat Direktori tugas_proyek dan Berpindah Direktori ke tugas_proyek
 [Deskripsi gambar] (https://drive.google.com/file/d/1b1K3nE4t1fNLMYlGzkHbiwL4H1mnoOI-/view?usp=drive_link) 
 ~~~
 mkdir tugas_proyek
